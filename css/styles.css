@@ -1,5 +1,5 @@
 /* ============================================================
-   SS Quick Loans — styles.css
+   Ihawu Finance — styles.css
    Mobile-first, pure CSS, zero dependencies
    ============================================================ */
 
@@ -7,23 +7,23 @@
 
 /* ── 1. CSS Variables ──────────────────────────────────────── */
 :root {
-  --primary: #1B2A49;
-  --accent: #2FA4B8;
-  --primary-dark: #162136;
-  --accent-hover: #238A9E;
-  --accent-light: #E6F5F8;
-  --accent-mid: #6EC1D6;
+  --primary: #1B3070;
+  --accent: #C9A84C;
+  --primary-dark: #132358;
+  --accent-hover: #A88934;
+  --accent-light: #FBF7EC;
+  --accent-mid: #D4B86A;
 
-  --text: #1B2A49;
-  --text-muted: #6B7280;
-  --bg: #F4FBFD;
+  --text: #0F1F3D;
+  --text-muted: #5A6A8A;
+  --bg: #F7F8FC;
   --card: #ffffff;
-  --border: #CCE8EF;
+  --border: #D4DCF0;
 
   --radius: 12px;
   --radius-sm: 8px;
-  --shadow: 0 2px 12px rgba(27, 42, 73, 0.07);
-  --shadow-lg: 0 8px 32px rgba(27, 42, 73, 0.12);
+  --shadow: 0 2px 12px rgba(27, 48, 112, 0.08);
+  --shadow-lg: 0 8px 32px rgba(27, 48, 112, 0.14);
 
   --font: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --transition: 0.2s ease;
@@ -147,13 +147,13 @@ p {
   background: var(--accent);
   color: #fff;
   border-color: var(--accent);
-  box-shadow: 0 4px 14px rgba(47, 164, 184, 0.35);
+  box-shadow: 0 4px 14px rgba(201, 168, 76, 0.35);
 }
 
 .btn-primary:hover {
   background: var(--accent-hover);
   border-color: var(--accent-hover);
-  box-shadow: 0 6px 20px rgba(47, 164, 184, 0.45);
+  box-shadow: 0 6px 20px rgba(201, 168, 76, 0.45);
   text-decoration: none;
   color: #fff;
 }
@@ -186,7 +186,7 @@ p {
   background: var(--accent);
   color: #fff;
   border-color: var(--accent);
-  box-shadow: 0 4px 14px rgba(47, 164, 184, 0.35);
+  box-shadow: 0 4px 14px rgba(201, 168, 76, 0.35);
 }
 
 .btn-accent:hover {
@@ -252,7 +252,7 @@ p {
   position: sticky;
   top: 0;
   z-index: 100;
-  box-shadow: 0 1px 8px rgba(27, 42, 73, 0.06);
+  box-shadow: 0 1px 8px rgba(27, 48, 112, 0.06);
 }
 
 .site-header .container--wide {
@@ -280,7 +280,7 @@ p {
 
 /* ── 9. Hero ───────────────────────────────────────────────── */
 .hero {
-  background: linear-gradient(135deg, var(--primary) 0%, #1e5a6e 100%);
+  background: linear-gradient(135deg, var(--primary) 0%, #0F2060 100%);
   color: #fff;
   padding: 60px 0 72px;
   position: relative;
@@ -665,7 +665,7 @@ p {
   border-radius: 50%;
   background: var(--accent);
   cursor: pointer;
-  box-shadow: 0 2px 8px rgba(47, 164, 184, 0.45);
+  box-shadow: 0 2px 8px rgba(201, 168, 76, 0.45);
   transition: transform var(--transition);
 }
 
@@ -678,7 +678,7 @@ p {
   background: var(--accent);
   cursor: pointer;
   border: none;
-  box-shadow: 0 2px 8px rgba(47, 164, 184, 0.45);
+  box-shadow: 0 2px 8px rgba(201, 168, 76, 0.45);
 }
 
 .slider-range {
@@ -715,7 +715,7 @@ p {
 
 .calc-result {
   background: var(--accent-light);
-  border: 1px solid #b3dde6;
+  border: 1px solid #D4C080;
   border-radius: var(--radius-sm);
   padding: 20px;
   text-align: center;
@@ -804,7 +804,7 @@ p {
 
 /* ── 17. Final CTA Section ─────────────────────────────────── */
 .cta-section {
-  background: linear-gradient(135deg, var(--primary) 0%, #1e5a6e 100%);
+  background: linear-gradient(135deg, var(--primary) 0%, #0F2060 100%);
   color: #fff;
   text-align: center;
   padding: 80px 0;
@@ -838,7 +838,7 @@ p {
 
 /* ── 18. Footer ────────────────────────────────────────────── */
 .site-footer {
-  background: #0d1a2e;
+  background: #0B1A3E;
   color: rgba(255, 255, 255, 0.55);
   padding: 48px 0 32px;
   font-size: 0.82rem;
@@ -960,7 +960,7 @@ p {
   border-top: 1px solid var(--border);
   padding: 12px 20px;
   z-index: 200;
-  box-shadow: 0 -4px 20px rgba(27, 42, 73, 0.1);
+  box-shadow: 0 -4px 20px rgba(27, 48, 112, 0.1);
   transform: translateY(0);
   transition: transform 0.3s ease;
 }
@@ -1105,7 +1105,7 @@ p {
 .input:focus,
 .select:focus {
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(47, 164, 184, 0.15);
+  box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.2);
 }
 
 .input.error,

@@ -1,13 +1,13 @@
 /**
- * SS Quick Loans — Brand Config
+ * Ihawu Finance — Brand Config
  * Edit BRAND below to update branding in one place.
  */
 
 const BRAND = {
-  company_name: "SS Quick Loans",
+  company_name: "Ihawu Finance",
   tagline: "Personal Financial Solutions",
-  primary_color: "#1B2A49",
-  accent_color: "#2FA4B8",
+  primary_color: "#1B3070",
+  accent_color: "#C9A84C",
   cta_text: "Apply Now",
   whatsapp_number: "+27615439540",
   owner_email: "mayibongweshabangu16@gmail.com",
@@ -46,7 +46,7 @@ function applyBrand(config) {
 
   document.querySelectorAll("[data-brand='whatsapp-btn']").forEach((el) => {
     const num = config.whatsapp_number.replace(/\D/g, "");
-    el.href = `https://wa.me/${num}?text=Hi%2C%20I%20just%20applied%20for%20a%20loan%20with%20SS%20Quick%20Loans`;
+    el.href = `https://wa.me/${num}?text=Hi%2C%20I%20just%20applied%20for%20a%20loan%20with%20Ihawu%20Finance`;
   });
 
   document.title = `${config.company_name} — ${config.loan_type}`;

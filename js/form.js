@@ -355,7 +355,7 @@
       body: JSON.stringify({
         access_key:          key,
         subject:             "New Loan Application — " + data.full_name,
-        from_name:           "SS Quick Loans Website",
+        from_name:           "Ihawu Finance Website",
         "Full Name":         data.full_name,
         "SA ID Number":      data.sa_id_number,
         "Phone":             data.phone,
